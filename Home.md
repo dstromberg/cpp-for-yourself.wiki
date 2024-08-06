@@ -1,7 +1,7 @@
 ```
 Author: dstromberg
 Branch: example-task
-Commit: 36d0499e8c2cdf24f16c8186b784f9893b673ebc
+Commit: 73d1bbb20f881a967215a5457ab452b081c0f734
 ```
 # Test results
 | Homework Name | Task Name | Test Name | Result |
